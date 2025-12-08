@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+.tmp
+*.log
+package-lock.json
+
+
+
